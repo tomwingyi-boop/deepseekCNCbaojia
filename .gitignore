@@ -1,6 +1,7 @@
 node_modules/
 dist/
 data.json
-*.log
+chat.json
 .env
+*.log
 .DS_Store

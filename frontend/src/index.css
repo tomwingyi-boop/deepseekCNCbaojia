@@ -374,3 +374,18 @@ tr:hover td {
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
+
+/* Chat widget 打字动画 */
+@keyframes typing {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+/* Chat widget 滚动条 */
+#root > div > [style*="position: fixed"][style*="bottom: 92px"] ::-webkit-scrollbar {
+  width: 4px;
+}
+#root > div > [style*="position: fixed"][style*="bottom: 92px"] ::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 2px;
+}

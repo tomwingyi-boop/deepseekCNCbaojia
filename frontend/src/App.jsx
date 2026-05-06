@@ -2,6 +2,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { getMaterials, calculateQuote, saveQuote, getQuotes, deleteQuote } from './api';
 import AdminPage from './components/AdminPage';
+import AgentPanel from './components/AgentPanel';
+import ChatWidget from './components/ChatWidget';
 
 function App() {
   const [page, setPage] = useState('quote');
@@ -138,7 +140,7 @@ function App() {
     fontWeight: active ? 600 : 400
   });
 
-  const pageTitle = page === 'admin' ? '材料管理 - 橡塑材料自动报价系统' : '在线报价 - 橡塑材料自动报价系统';
+  const pageTitle = page === 'admin' ? '材料管理 - 橡塑材料自动报价系统' : page === 'agent' ? '客服中心 - 橡塑材料自动报价系统' : '在线报价 - 橡塑材料自动报价系统';
 
   return (
     <div>
@@ -146,6 +148,8 @@ function App() {
         <title>{pageTitle}</title>
         <meta name="description" content={page === 'admin'
           ? '管理橡塑材料列表，添加、编辑、删除材料及其价格、密度、加工费等参数'
+          : page === 'agent'
+          ? '客服中心，管理用户咨询对话，配置智能FAQ知识库'
           : '在线计算橡胶塑料材料价格，支持按重量或尺寸报价，含加工费和批量折扣'} />
       </Helmet>
       <header className="header">
@@ -161,6 +165,9 @@ function App() {
             <button style={tabStyle(page === 'admin')} onClick={() => switchPage('admin')} aria-current={page === 'admin' ? 'page' : undefined}>
               <span aria-hidden="true">⚙️</span> 管理
             </button>
+            <button style={tabStyle(page === 'agent')} onClick={() => switchPage('agent')} aria-current={page === 'agent' ? 'page' : undefined}>
+              <span aria-hidden="true">🎧</span> 客服
+            </button>
           </nav>
         </div>
       </header>
@@ -168,6 +175,8 @@ function App() {
       <main className="container" role="main">
         {page === 'admin' ? (
           <AdminPage showToast={showToast} />
+        ) : page === 'agent' ? (
+          <AgentPanel showToast={showToast} />
         ) : (
           <>
             <div className="grid">
@@ -435,6 +444,7 @@ function App() {
       </main>
 
       {toast && <div className="toast" role="alert" aria-live="polite">{toast}</div>}
+      <ChatWidget />
     </div>
   );
 }

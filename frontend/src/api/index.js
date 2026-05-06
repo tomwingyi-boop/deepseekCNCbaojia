@@ -41,3 +41,51 @@ export const getQuotes = (limit = 50, offset = 0) =>
 
 export const deleteQuote = (id) =>
   request(`/quotes/${id}`, { method: 'DELETE' });
+
+// 聊天
+export const createConversation = (customer_name) =>
+  request('/chat/conversations', {
+    method: 'POST',
+    body: JSON.stringify({ customer_name })
+  });
+
+export const getConversations = (status) =>
+  request(`/chat/conversations${status ? `?status=${status}` : ''}`);
+
+export const getMessages = (conversationId) =>
+  request(`/chat/conversations/${conversationId}/messages`);
+
+export const sendMessage = (conversationId, content) =>
+  request(`/chat/conversations/${conversationId}/messages`, {
+    method: 'POST',
+    body: JSON.stringify({ content })
+  });
+
+export const agentReply = (conversationId, content) =>
+  request(`/chat/conversations/${conversationId}/agent`, {
+    method: 'POST',
+    body: JSON.stringify({ content })
+  });
+
+export const updateConversation = (id, data) =>
+  request(`/chat/conversations/${id}`, {
+    method: 'PUT',
+    body: JSON.stringify(data)
+  });
+
+export const getFaqs = () => request('/chat/faq');
+
+export const createFaq = (data) =>
+  request('/chat/faq', {
+    method: 'POST',
+    body: JSON.stringify(data)
+  });
+
+export const updateFaq = (id, data) =>
+  request(`/chat/faq/${id}`, {
+    method: 'PUT',
+    body: JSON.stringify(data)
+  });
+
+export const deleteFaq = (id) =>
+  request(`/chat/faq/${id}`, { method: 'DELETE' });
