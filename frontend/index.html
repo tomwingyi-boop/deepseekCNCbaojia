@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="author" content="橡塑材料报价系统" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- SEO Meta -->
+    <title>橡塑材料自动报价系统 - 在线快速计算橡胶塑料材料价格</title>
+    <meta name="description" content="橡塑材料自动报价系统，支持天然橡胶、丁腈橡胶、硅胶、PVC、尼龙等10余种橡塑材料的在线快速报价。按重量或尺寸计算，含加工费和批量折扣。" />
+    <meta name="keywords" content="橡塑材料报价,橡胶价格计算,塑料报价系统,材料成本核算,天然橡胶价格,硅胶报价,PVC报价,在线报价工具" />
+    <link rel="canonical" href="https://rubber-quote.example.com" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="橡塑材料自动报价系统" />
+    <meta property="og:description" content="在线快速计算橡胶塑料材料价格，支持多种材料、按重量/尺寸报价，含加工费和批量折扣。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="橡塑材料自动报价系统" />
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="http://localhost:3001" />
+    <link rel="dns-prefetch" href="http://localhost:3001" />
+
+    <!-- JSON-LD Structured Data: 应用 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "橡塑材料自动报价系统",
+      "description": "在线快速计算橡胶塑料材料价格，支持多种材料、按重量或尺寸计算，含加工费和批量折扣。",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "橡塑材料报价系统"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: 物料价格 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "橡塑材料列表",
+      "description": "支持报价的橡塑材料清单",
+      "itemListElement": [
+        {"@type":"Product","position":1,"name":"天然橡胶","description":"天然乳胶制成，高弹性耐磨","offers":{"@type":"Offer","price":"28","priceCurrency":"CNY"}},
+        {"@type":"Product","position":2,"name":"丁腈橡胶 (NBR)","description":"耐油性好，适用于密封件","offers":{"@type":"Offer","price":"35","priceCurrency":"CNY"}},
+        {"@type":"Product","position":3,"name":"硅胶 (VMQ)","description":"耐高低温，食品级安全","offers":{"@type":"Offer","price":"65","priceCurrency":"CNY"}},
+        {"@type":"Product","position":4,"name":"三元乙丙橡胶 (EPDM)","description":"耐候耐老化","offers":{"@type":"Offer","price":"32","priceCurrency":"CNY"}},
+        {"@type":"Product","position":5,"name":"聚氨酯 (PU)","description":"高强度耐磨","offers":{"@type":"Offer","price":"45","priceCurrency":"CNY"}},
+        {"@type":"Product","position":6,"name":"聚氯乙烯 (PVC)","description":"通用塑料，耐腐蚀绝缘","offers":{"@type":"Offer","price":"12","priceCurrency":"CNY"}},
+        {"@type":"Product","position":7,"name":"尼龙 (PA)","description":"高强度耐磨自润滑","offers":{"@type":"Offer","price":"38","priceCurrency":"CNY"}},
+        {"@type":"Product","position":8,"name":"聚四氟乙烯 (PTFE)","description":"耐腐蚀耐高温","offers":{"@type":"Offer","price":"85","priceCurrency":"CNY"}},
+        {"@type":"Product","position":9,"name":"聚丙烯 (PP)","description":"轻质耐化学腐蚀","offers":{"@type":"Offer","price":"10","priceCurrency":"CNY"}},
+        {"@type":"Product","position":10,"name":"氟橡胶 (FKM)","description":"耐高温耐强腐蚀","offers":{"@type":"Offer","price":"120","priceCurrency":"CNY"}}
+      ]
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💰</text></svg>" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

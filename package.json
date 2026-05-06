@@ -1,0 +1,10 @@
+{
+  "name": "rubber-quote",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && node src/index.js",
+    "frontend": "cd frontend && npx vite",
+    "dev": "npx concurrently \"npm run backend\" \"npm run frontend\""
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "天然橡胶",
+    "category": "橡胶",
+    "price_per_kg": 28,
+    "processing_fee": 50,
+    "min_weight": 0.5,
+    "density": 0.92,
+    "description": "天然乳胶制成，高弹性、耐磨耐撕裂",
+    "unit": "kg"
+  },
+  {
+    "id": 2,
+    "name": "丁腈橡胶 (NBR)",
+    "category": "橡胶",
+    "price_per_kg": 35,
+    "processing_fee": 60,
+    "min_weight": 0.5,
+    "density": 1.0,
+    "description": "耐油性好，适用于密封件、油管",
+    "unit": "kg"
+  },
+  {
+    "id": 3,
+    "name": "硅胶 (VMQ)",
+    "category": "橡胶",
+    "price_per_kg": 65,
+    "processing_fee": 80,
+    "min_weight": 0.3,
+    "density": 1.2,
+    "description": "耐高低温，食品级安全，适用于密封圈、厨具",
+    "unit": "kg"
+  },
+  {
+    "id": 4,
+    "name": "三元乙丙橡胶 (EPDM)",
+    "category": "橡胶",
+    "price_per_kg": 32,
+    "processing_fee": 55,
+    "min_weight": 0.5,
+    "density": 0.86,
+    "description": "耐候耐老化，适用于户外密封条、门窗胶条",
+    "unit": "kg"
+  },
+  {
+    "id": 5,
+    "name": "聚氨酯 (PU)",
+    "category": "橡胶",
+    "price_per_kg": 45,
+    "processing_fee": 70,
+    "min_weight": 0.3,
+    "density": 1.2,
+    "description": "高强度耐磨，适用于密封件、减震件",
+    "unit": "kg"
+  },
+  {
+    "id": 6,
+    "name": "聚氯乙烯 (PVC)",
+    "category": "塑料",
+    "price_per_kg": 12,
+    "processing_fee": 30,
+    "min_weight": 1,
+    "density": 1.4,
+    "description": "通用塑料，耐腐蚀绝缘，适用于管材、密封条",
+    "unit": "kg"
+  },
+  {
+    "id": 7,
+    "name": "尼龙 (PA)",
+    "category": "塑料",
+    "price_per_kg": 38,
+    "processing_fee": 65,
+    "min_weight": 0.5,
+    "density": 1.14,
+    "description": "高强度和刚性，耐磨自润滑，适用于齿轮、轴承",
+    "unit": "kg"
+  },
+  {
+    "id": 8,
+    "name": "聚四氟乙烯 (PTFE)",
+    "category": "塑料",
+    "price_per_kg": 85,
+    "processing_fee": 100,
+    "min_weight": 0.2,
+    "density": 2.2,
+    "description": "耐腐蚀耐高温，摩擦系数极低，适用于密封垫片",
+    "unit": "kg"
+  },
+  {
+    "id": 9,
+    "name": "聚丙烯 (PP)",
+    "category": "塑料",
+    "price_per_kg": 10,
+    "processing_fee": 25,
+    "min_weight": 1,
+    "density": 0.91,
+    "description": "轻质耐化学腐蚀，适用于容器、管道",
+    "unit": "kg"
+  },
+  {
+    "id": 10,
+    "name": "氟橡胶 (FKM)",
+    "category": "橡胶",
+    "price_per_kg": 120,
+    "processing_fee": 150,
+    "min_weight": 0.2,
+    "density": 1.8,
+    "description": "耐高温耐强腐蚀，适用于航空、化工密封",
+    "unit": "kg"
+  },
+  {
+    "id": 11,
+    "name": "电木板",
+    "category": "塑料",
+    "price_per_kg": 12,
+    "processing_fee": 0,
+    "min_weight": 10,
+    "density": 1.3,
+    "description": "耐高温",
+    "unit": "kg"
+  }
+]
